@@ -9,6 +9,7 @@ Kids World App is an App for kids to discover about the world.
 In this project we will develop a app with game features to encourage kids to learn more about the world and be a little competitive with himself, beating his own scores.
 
 #The App
+* Associative learning
 * Easy to use
 * Attractive images
 * Cute songs/musics/fx
