@@ -1,6 +1,6 @@
 # Welcome to the **cs3892015team5** wiki!
 
-# Team 5 - 
+# Team 5 
  dos Santos Okano  
  Silva Freitas  
  Yin   
@@ -10,7 +10,7 @@
 #Kids World App
 **Theme**: Learning apps for small children
 
-##1 - What is the name of the app you want to develop? 
+## 1 - What is the name of the app you want to develop? 
 Kids World
 
 ## 2 - What is the app you want to develop? (Description in less than 250 words)
@@ -29,25 +29,25 @@ Children with less than 4 years.
 The app will encourage children to associate images, sounds and letters, Through repetition of the examples, kids can start to recognize patterns associated with particular images (shapes).
 
 ## 7 - What are the major features of the app?
-* Activities divided by subject;
-* Colors
-* Numbers / Letters
-* Shapes
+ * Activities divided by subject;
+ * Colors
+ * Numbers / Letters
+ * Shapes
 
 ## 8 - How is this app unique?
 It is targeted to children with less than 4 years, so we will try to encourage children with sounds and an intuitive interface.
 
 ## 9 - What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time and on budget? Identify 4 to 6 risks that are relevant in your case.
-* None of us has Android experience
-* Communication
-* Deciding what makes a good GUI for small children
-* Finding appropriate images and sounds
+ * None of us has Android experience
+ * Communication
+ * Deciding what makes a good GUI for small children
+ * Finding appropriate images and sounds
 
 ## 10 - What similar apps exist on the market? (at least 5 apps)
-* Educational Games for Kids
-* Kids learn Shapes
-* Kids Shapes & Colors Preschool
-* Toddler Colors
-* Kids Colors
+ * Educational Games for Kids
+ * Kids learn Shapes
+ * Kids Shapes & Colors Preschool
+ * Toddler Colors
+ * Kids Colors
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/1690319_600032170097198_3924144887723487821_n.jpg?oh=81e6181ee6e9fe446d436e57dfaaa440&oe=5587810C)
