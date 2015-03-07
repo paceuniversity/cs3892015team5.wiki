@@ -1,9 +1,9 @@
 # Welcome to the **cs3892015team5** wiki!
 
 # Team 5 - 
-dos Santos Okano
-Silva Freitas
-Yin
+ dos Santos Okano
+ Silva Freitas
+ Yin
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
 
