@@ -10,7 +10,7 @@
 #Kids World App
  **Theme**: Learning apps for small children
 
- ## 1 - What is the name of the app you want to develop? 
+ ##1 - What is the name of the app you want to develop? 
   Kids World
 
  ## 2 - What is the app you want to develop? (Description in less than 250 words)
