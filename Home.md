@@ -10,10 +10,10 @@
 #Kids World App
 **Theme**: Learning apps for small children
 
-## 1 - What is the name of the app you want to develop? 
+### 1 - What is the name of the app you want to develop? 
 Kids World
 
-## 2 - What is the app you want to develop? (Description in less than 250 words)
+### 2 - What is the app you want to develop? (Description in less than 250 words)
 Kids World is an App that will allow kids to learn more about the world. Kids will associate images with names and sounds, this will help small children's parents to teach the kids more about simple things like colors, numbers, letters and shapes.
 
 ## 3 - What is your 140-character pitch for this app?
