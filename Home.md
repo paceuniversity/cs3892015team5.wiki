@@ -8,7 +8,7 @@
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
 
 #Kids World App
-    **Theme**: Learning apps for small children
+***    **Theme**: Learning apps for small children
 
     ## 1 - What is the name of the app you want to develop? 
         Kids World
