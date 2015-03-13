@@ -11,7 +11,7 @@
 Kids World is an App that will allow kids to learn more about the world. Kids will associate images with names and sounds, this will help small children's parents to teach the kids more about simple things like colors, numbers, letters and shapes.
 
 ### Idea Proposal
-<https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit>
+[Click here!](https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit)
 
 ### Product Backlog
  * http://bit.ly/198Ntn2
