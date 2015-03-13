@@ -13,9 +13,7 @@ Kids World is an App that will allow kids to learn more about the world. Kids wi
 # Idea Proposal
 <https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit>
 
-# Idea
-### Product Backlog
- * Using google spreadsheets
+# Product Backlog
  * http://bit.ly/198Ntn2
 
 ## Tools
