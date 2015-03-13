@@ -7,7 +7,10 @@
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
 
-#Kids World App
+# Kids World App Description
+Kids World is an App that will allow kids to learn more about the world. Kids will associate images with names and sounds, this will help small children's parents to teach the kids more about simple things like colors, numbers, letters and shapes.
+
+# Idea Proposal
 **Theme**: Learning apps for small children# 
 
 ### 1 - What is the name of the app you want to develop? 
