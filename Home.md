@@ -14,7 +14,7 @@ Kids World is an App that will allow kids to learn more about the world. Kids wi
 [Click here!](https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit)
 
 ### Product Backlog
-[Google Docs](http://bit.ly/198Ntn2)
+[User Stories](http://bit.ly/198Ntn2)
 
 ### Architecture&Design
 ### Content
