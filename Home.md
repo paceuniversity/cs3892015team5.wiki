@@ -15,7 +15,7 @@ Kids World is an App that will allow kids to learn more about the world. Kids wi
 
 ### Product Backlog
 [User Stories](http://bit.ly/198Ntn2)
-
+[Requirement Validation]
 ### Architecture&Design
 ### Content
 ### Scrums
