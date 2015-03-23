@@ -1,7 +1,8 @@
 ## Welcome to the **cs3892015team5** wiki!
 
 ### Team 5 members:
-*  dos Santos Okano
+*  dos Santos Okano  
+
 Email: williamokano@gmail.com
 Role: Developer
 
