@@ -3,16 +3,18 @@
 ### Team 5 members:
 *  dos Santos Okano  
 
-    Email: williamokano@gmail.com
-Role: Developer
+    Email: williamokano@gmail.com  
+    Role: Developer
 
-*  Silva Freitas
-Email: js42957n@pace.edu
-Role: Scrum Master / Developer
+*  Silva Freitas  
 
-*  Yin
-Email: 
-Role: Product Owner / Developer
+    Email: js42957n@pace.edu  
+    Role: Scrum Master / Developer
+
+*  Yin  
+
+    Email:   
+    Role: Product Owner / Developer
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
 
