@@ -64,5 +64,3 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 - [GitHub](http://github.com/)  
 - [Google Spreadsheets](https://docs.google.com/spreadsheets)  
 - Post-its
-
-![](https://scontent-iad.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/1690319_600032170097198_3924144887723487821_n.jpg?oh=81e6181ee6e9fe446d436e57dfaaa440&oe=5587810C)
