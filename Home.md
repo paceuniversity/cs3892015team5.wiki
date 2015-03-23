@@ -37,15 +37,31 @@ Our app will be called Kids World and it is an App that will allow kids to learn
   - Second user story looks like it’s functional.  
   - Priority should have more levels. Example: High, Medium, Low instead of just Required and Optional.
 
-### Architecture&Design
-### Content
-### Scrums
-### Demo&Retrospectives
-### Testing
-### Process description
-### Communications
+### Architecture&Design  
+
+### Content  
+
+### Scrums  
+
+### Demo&Retrospectives  
+
+### Testing  
+
+### Process description  
+
+### Communications  
+  All the team communication is done through:
+- Face-to-face in class
+- Email
+- Facebook
+
 ### Calendar
-[Click Here](http://bit.ly/1CjsDMF)
-### Tools
+[Click Here](http://bit.ly/1CjsDMF)  
+
+### Tools  
+- [Android Studio](http://developer.android.com/tools/studio/index.html)  
+- [GitHub](http://github.com/)  
+- [Google Spreadsheets](https://docs.google.com/spreadsheets)  
+- Post-its
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/1690319_600032170097198_3924144887723487821_n.jpg?oh=81e6181ee6e9fe446d436e57dfaaa440&oe=5587810C)
