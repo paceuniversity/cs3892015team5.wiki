@@ -13,7 +13,7 @@
 
 *  Yin  
 
-    Email:   
+    Email: evapyhpzy@gmail.com   
     Role: Product Owner / Developer
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
@@ -26,8 +26,16 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 
 ### Product Backlog
 * [User Stories](http://bit.ly/1FS4RZf)
-* [User Stories](http://bit.ly/198Ntn2)
 * [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)
+## Feedback from other team
+~Pros  
+ Very good organization.  
+ Formatting was perfect  
+
+~Issues  
+ - First user story with children is vague, split into different, specific user stories.  
+ - Second user story looks like it’s functional.  
+ - Priority should have more levels. Example: High, Medium, Low instead of just Required and Optional
 
 ### Architecture&Design
 ### Content
