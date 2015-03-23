@@ -29,8 +29,8 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 * [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)  
 * Feedback from other team  
  ~Pros  
-    Very good organization.  
-    Formatting was perfect  
+  - Very good organization.  
+  - Formatting was perfect  
  
  ~Issues  
   - First user story with children is vague, split into different, specific user stories.  
