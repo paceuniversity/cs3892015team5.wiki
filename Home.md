@@ -27,7 +27,8 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Product Backlog
 * [User Stories](http://bit.ly/1FS4RZf)
 * [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)  
-* Feedback from team 6
+* Feedback from team 6  
+
  ~Pros  
   - Very good organization.  
   - Formatting was perfect.  
