@@ -1,14 +1,22 @@
 ## Welcome to the **cs3892015team5** wiki!
 
-### Team 5 
+### Team 5 members:
 *  dos Santos Okano
-*  Silva Freitas  
-*  Yin 
+    Email: williamokano@gmail.com
+    Role: Developer
+
+*  Silva Freitas
+    Email: js42957n@pace.edu
+    Role: Scrum Master / Developer
+
+*  Yin
+    Email: 
+    Role: Product Owner / Developer
 
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
 
-### Kids World App Description
-Kids World is an App that will allow kids to learn more about the world. Kids will associate images with names and sounds, this will help small children's parents to teach the kids more about simple things like colors, numbers, letters and shapes.
+### App Description
+Our app will be called Kids World and it is an App that will allow kids to learn more about the world. Kids will have access to quizzes. These quizzes will consist of images with names and sounds, and the kids will have chances to guess the image that is related to that particular sound. This will help small children's parents to teach the kids about simple things like colors, numbers, letters and shapes.
 
 ### Idea Proposal
 [Click here!](https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit)
