@@ -25,6 +25,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 [Click here!](https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit)
 
 ### Product Backlog
+* [User Stories](http://bit.ly/1FS4RZf)
 * [User Stories](http://bit.ly/198Ntn2)
 * [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)
 
