@@ -44,6 +44,8 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 
 ### Scrums  
 
+[Sprint 1 planning](http://bit.ly/1N69PEb) 
+
 ### Demo&Retrospectives  
 
 ### Testing  
