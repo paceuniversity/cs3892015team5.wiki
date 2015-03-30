@@ -39,7 +39,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
   - Priority should have more levels. Example: High, Medium, Low instead of just Required and Optional.
 
 ### Architecture&Design  
-
+![Preliminary Architecture](https://farm8.staticflickr.com/7585/16915605502_95b059f131.jpg)
 ### Content  
 
 ### Scrums  
