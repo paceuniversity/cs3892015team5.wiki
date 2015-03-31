@@ -27,16 +27,6 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Product Backlog
 * [User Stories](http://bit.ly/1FS4RZf)
 * [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)  
-* Feedback from team 6  
-
- ~Pros  
-  - Very good organization.  
-  - Formatting was perfect.  
- 
- ~Issues  
-  - First user story with children is vague, split into different, specific user stories.  
-  - Second user story looks like it’s functional.  
-  - Priority should have more levels. Example: High, Medium, Low instead of just Required and Optional.
 
 ### Architecture&Design  
 ![Preliminary Architecture](http://a4.qpic.cn/psb?/V13ODqvm4B0frI/4F4WFYJvbWtaMV1jFXaPTAXZN7gy*tWLVrwMgSDHDrg!/m/dA8AAAAAAAAAnull&bo=RAOAAgAAAAAFB.E!&rf=photolist&t=5)
