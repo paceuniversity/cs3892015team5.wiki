@@ -33,9 +33,11 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Content  
 
 ### Scrums  
+[Scrum 2 backlog](https://docs.google.com/document/d/1TSn_lRNm6en2UqqComXQdkEDIfjqCOWleXvxDrWOq0A/edit?usp=sharing)  
 
-[Sprint 1 backlog](http://bit.ly/1N69PEb)  
-[Sprint 2 backlog](https://docs.google.com/document/d/1TSn_lRNm6en2UqqComXQdkEDIfjqCOWleXvxDrWOq0A/edit?usp=sharing)
+### Sprint Planning  
+[Sprint 1](http://bit.ly/1N69PEb) 
+
 
 ### Demo&Retrospectives  
 
