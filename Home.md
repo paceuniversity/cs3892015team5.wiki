@@ -39,7 +39,8 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 [Sprint 1](http://bit.ly/1N69PEb) 
 
 
-### Demo&Retrospectives  
+### Demo & Retrospectives  
+[Demo 1](https://www.youtube.com/watch?v=nBW4-NOJ7lw)
 
 ### Testing  
 
