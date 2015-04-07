@@ -21,9 +21,6 @@
 ### App Description
 Our app will be called Kids World and it is an App that will allow kids to learn more about the world. Kids will have access to quizzes. These quizzes will consist of images with names and sounds, and the kids will have chances to guess the image that is related to that particular sound. This will help small children's parents to teach the kids about simple things like colors, numbers, letters and shapes.
 
-### Idea Proposal
-[Click here!](https://docs.google.com/document/d/1H0HCfW2CRJoYalKrASNbvF5Da8-6xdBH7EPOX_gUKIE/edit)  
-
 ### Product Backlog
 * [User Stories](http://bit.ly/1FS4RZf)
 * [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)  
