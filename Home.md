@@ -1,4 +1,4 @@
-## Welcome to the **cs3892015team5** wiki!
+## Kids World App wiki!
 
 ### Team 5 members:
 *  dos Santos Okano  
