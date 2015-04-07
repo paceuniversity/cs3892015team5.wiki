@@ -19,11 +19,7 @@
 ![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
 
 ### App Description
-Our app will be called Kids World and it is an App that will allow kids to learn more about the world. Kids will have access to quizzes. These quizzes will consist of images with names and sounds, and the kids will have chances to guess the image that is related to that particular sound. This will help small children's parents to teach the kids about simple things like colors, numbers, letters and shapes.
-
-### Product Backlog
-* [User Stories](http://bit.ly/1FS4RZf)
-* [Requirement Validation](https://docs.google.com/document/d/1gQX2zLNs7yNrVxcZBhDYeN8bzFx4loUQlcmgqhqFdHA/edit)  
+Our app will be called Kids World and it is an App that will allow kids to learn more about the world. Kids will have access to quizzes. These quizzes will consist of images with names and sounds, and the kids will have chances to guess the image that is related to that particular sound. This will help small children's parents to teach the kids about simple things like colors, numbers, letters and shapes.    
 
 ### Architecture&Design  
 ![Preliminary Architecture](http://a4.qpic.cn/psb?/V13ODqvm4B0frI/4F4WFYJvbWtaMV1jFXaPTAXZN7gy*tWLVrwMgSDHDrg!/m/dA8AAAAAAAAAnull&bo=RAOAAgAAAAAFB.E!&rf=photolist&t=5)
