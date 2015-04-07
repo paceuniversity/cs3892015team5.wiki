@@ -16,41 +16,7 @@
     Email: evapyhpzy@gmail.com   
     Role: Product Owner / Developer
 
-![](https://scontent-iad.xx.fbcdn.net/hphotos-xfp1/t31.0-8/11002697_600036846763397_2661336565306300674_o.jpg)
+![](http://bit.ly/1FxJLOE)
 
 ### App Description
 Our app will be called Kids World and it is an App that will allow kids to learn more about the world. Kids will have access to quizzes. These quizzes will consist of images with names and sounds, and the kids will have chances to guess the image that is related to that particular sound. This will help small children's parents to teach the kids about simple things like colors, numbers, letters and shapes.    
-
-### Architecture&Design  
-![Preliminary Architecture](http://a4.qpic.cn/psb?/V13ODqvm4B0frI/4F4WFYJvbWtaMV1jFXaPTAXZN7gy*tWLVrwMgSDHDrg!/m/dA8AAAAAAAAAnull&bo=RAOAAgAAAAAFB.E!&rf=photolist&t=5)
-### Content  
-
-### Scrums  
-[Meeting 03/26](http://bit.ly/1CatqvU)  
-[Meeting 03/31](http://bit.ly/1DfJ6lu)  
-
-### Sprint Planning  
-[Sprint 1](http://bit.ly/1N69PEb) 
-
-
-### Demo & Retrospectives  
-[Demo 1](https://www.youtube.com/watch?v=nBW4-NOJ7lw)
-
-### Testing  
-
-### Process description  
-
-### Communications  
-  All the team communication is done through:
-- Face-to-face in class
-- Email
-- Facebook
-
-### Calendar
-[Click Here](http://bit.ly/1CjsDMF)  
-
-### Tools  
-- [Android Studio](http://developer.android.com/tools/studio/index.html)  
-- [GitHub](http://github.com/)  
-- [Google Spreadsheets](https://docs.google.com/spreadsheets)  
-- Post-its
