@@ -33,7 +33,8 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Content  
 
 ### Scrums  
-[Meeting 03/31](https://docs.google.com/document/d/1TSn_lRNm6en2UqqComXQdkEDIfjqCOWleXvxDrWOq0A/edit?usp=sharing)  
+[Meeting 03/26](http://bit.ly/1CatqvU)
+[Meeting 03/31](http://bit.ly/1DfJ6lu)  
 
 ### Sprint Planning  
 [Sprint 1](http://bit.ly/1N69PEb) 
