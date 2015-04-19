@@ -53,6 +53,7 @@ All the team communication is done through:
 - Face-to-face in class
 - Email
 - Facebook
+
 ### Tools
 - [Android Studio](http://developer.android.com/tools/studio/index.html)  
 - [GitHub](http://github.com/)  
