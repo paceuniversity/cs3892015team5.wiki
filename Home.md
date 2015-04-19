@@ -3,8 +3,8 @@
 ### Team 5 members:
 *  dos Santos Okano  
 
-    Email: williamokano [at] gmail [dot] com  
-    Role: Developer
+    Email: williamokano@gmail.com  
+    Role: Product Owner/Developer
 
 *  Silva Freitas  
 
@@ -14,7 +14,7 @@
 *  Yin  
 
     Email: evapyhpzy@gmail.com   
-    Role: Product Owner / Developer
+    Role: Developer
 
 ![](http://bit.ly/1FxJLOE)
 
