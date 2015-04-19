@@ -47,3 +47,6 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Communications
 ### Calendar
 ### Tools
+- [Android Studio](http://developer.android.com/tools/studio/index.html)  
+- [GitHub](http://github.com/)  
+- [Google Spreadsheets](https://docs.google.com/spreadsheets)  
