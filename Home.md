@@ -52,6 +52,7 @@ All the team communication is done through:
 - Email
 - Facebook
 ### Calendar
+[Calendar](http://bit.ly/1CjsDMF)  
 ### Tools
 - [Android Studio](http://developer.android.com/tools/studio/index.html)  
 - [GitHub](http://github.com/)  
