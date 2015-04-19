@@ -18,6 +18,8 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Idea Proposal
 [Idea Proposal](http://bit.ly/1yaBu3C)  
 ### Product Backlog
+* [User Stories](http://bit.ly/1y15r5M)
+* [Requirement Validation](http://bit.ly/1Cavyns)
 ### Architecture&Design
 ### Content
 ### Sprint Planning
