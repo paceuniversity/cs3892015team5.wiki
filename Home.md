@@ -16,6 +16,7 @@
 Our app will be called Kids World and it is an App that will allow kids to learn more about the world. Kids will have access to quizzes. These quizzes will consist of images with names and sounds, and the kids will have chances to guess the image that is related to that particular sound. This will help small children's parents to teach the kids about simple things like colors, numbers, letters and shapes.    
 
 ### Idea Proposal
+[Idea Proposal](http://bit.ly/1yaBu3C)  
 ### Product Backlog
 ### Architecture&Design
 ### Content
