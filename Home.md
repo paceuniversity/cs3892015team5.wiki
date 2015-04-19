@@ -29,6 +29,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ![ERD](https://raw.githubusercontent.com/paceuniversity/cs3892015team5/master/Samples/Pictures/mer_kids_world.png)
 ### Content
 ### Sprint Planning
+[Sprint 1](http://bit.ly/1N69PEb) 
 ### Scrums
 ### Demo&Retrospectives
 ### Code
