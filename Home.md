@@ -47,6 +47,10 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Process Description
 [Software Process Reflection](https://drive.google.com/drive/folders/0BygxlnATcY83fm52ZXQzWEh6UzZJOFZvYk5GY0pxZXh5SENVRzlWSmFiWGt1Z1BHemJLa28)
 ### Communications
+All the team communication is done through:
+- Face-to-face in class
+- Email
+- Facebook
 ### Calendar
 ### Tools
 - [Android Studio](http://developer.android.com/tools/studio/index.html)  
