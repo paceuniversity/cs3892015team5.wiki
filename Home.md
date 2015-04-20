@@ -33,7 +33,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Sprint Planning
 [Sprint 1](http://bit.ly/1N69PEb) 
 
-[Sprint 2](https://docs.google.com/document/d/1FpXaRkWmrIMPVcEVVtBQ8mf4u9M9xRB30dPKhK2p9W8/edit)
+[Sprint 2](https://docs.google.com/document/d/1glucj_wxEbmjL6g5C8R-sNqcRWhKV-P04E2o3zhHxgo/edit)
 ### Scrums
 [Meeting 03/26](http://bit.ly/1CatqvU)  
   
