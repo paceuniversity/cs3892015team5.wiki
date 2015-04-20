@@ -49,7 +49,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Code
 ### Testing
 ### Process Description
-[Software Process Reflection](https://drive.google.com/drive/folders/0BygxlnATcY83fm52ZXQzWEh6UzZJOFZvYk5GY0pxZXh5SENVRzlWSmFiWGt1Z1BHemJLa28)
+[Software Process Reflection](https://docs.google.com/document/d/1FpXaRkWmrIMPVcEVVtBQ8mf4u9M9xRB30dPKhK2p9W8/edit)
 ### Communications
 All the team communication is done through:
 - Face-to-face in class
