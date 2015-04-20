@@ -41,7 +41,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 
 [Meeting 04/14](http://bit.ly/1PZlMxO)
 
-[Meeting 04/20](http://bit.ly/1G2lW1G)
+[Meeting 04/16](http://bit.ly/1G2lW1G)
 ### Demo&Retrospectives
 [Demo 1](https://www.youtube.com/watch?v=nBW4-NOJ7lw)
 ### Code
