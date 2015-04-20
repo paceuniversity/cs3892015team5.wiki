@@ -35,15 +35,15 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 
 [Sprint 2](https://docs.google.com/document/d/1glucj_wxEbmjL6g5C8R-sNqcRWhKV-P04E2o3zhHxgo/edit)
 ### Scrums
-[Meeting 03/26](http://bit.ly/1CatqvU)  
+[Scrum Meeting 03/26](http://bit.ly/1CatqvU)  
   
-[Meeting 03/31](http://bit.ly/1DfJ6lu)   
+[Scrum Meeting 03/31](http://bit.ly/1DfJ6lu)   
 
-[Meeting 04/07](http://bit.ly/1DZLf5q)  
+[Scrum Meeting 04/07](http://bit.ly/1DZLf5q)  
 
-[Meeting 04/14](http://bit.ly/1PZlMxO)
+[Scrum Meeting 04/14](http://bit.ly/1PZlMxO)
 
-[Meeting 04/16](http://bit.ly/1G2lW1G)
+[Scrum Meeting 04/16](http://bit.ly/1G2lW1G)
 ### Demo&Retrospectives
 [Demo 1](https://www.youtube.com/watch?v=nBW4-NOJ7lw)
 ### Code
