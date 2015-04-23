@@ -2,7 +2,7 @@
 
 ### Team 5 members:
 *  dos Santos Okano  
-    Email: williamokano@gmail.com  
+    Email: wd34287n@pace.edu  
     Role: Product Owner/Developer
 *  Silva Freitas  
     Email: js42957n@pace.edu  
