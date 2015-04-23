@@ -19,16 +19,7 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 [Idea Proposal](http://bit.ly/1yaBu3C) 
 ### Calendar
 [Calendar](http://bit.ly/1CjsDMF)   
-### Product Backlog
-* [User Stories](http://bit.ly/1y15r5M)
-* [Requirement Validation](http://bit.ly/1Cavyns)
 
-### Architecture&Design
-![Preliminary Architecture](http://bit.ly/1DfL8Cj)  
-
-![Architecture v1 04/07/15](https://raw.githubusercontent.com/paceuniversity/cs3892015team5/master/Samples/Pictures/Interface_v1.png)  
-
-![ERD](https://raw.githubusercontent.com/paceuniversity/cs3892015team5/master/Samples/Pictures/mer_kids_world.png)
 ### Content
 ### Code
 ### Testing
