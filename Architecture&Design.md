@@ -1,1 +1,1 @@
-d
+![Preliminary Architecture](http://bit.ly/1DfL8Cj)  
