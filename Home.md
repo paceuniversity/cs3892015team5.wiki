@@ -20,8 +20,6 @@ Our app will be called Kids World and it is an App that will allow kids to learn
 ### Calendar
 [Calendar](http://bit.ly/1CjsDMF)   
 
-### Content
-### Code
 ### Communications
 All the team communication is done through:
 - Face-to-face in class
