@@ -1,4 +1,0 @@
-- [Android Studio](http://developer.android.com/tools/studio/index.html)  
-- [GitHub](http://github.com/)  
-- [Google Spreadsheets](https://docs.google.com/spreadsheets)  
-- Post-its
